@@ -1,0 +1,6 @@
+{
+  "name": "Discovery Science Lab",
+  "description": "An interactive digital science lab for students to safely explore Biology, Chemistry, and Physics through hands-on visual simulations, guided activities, and a check-for-understanding quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
